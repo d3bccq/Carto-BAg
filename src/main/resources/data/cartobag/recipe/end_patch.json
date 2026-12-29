@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PAP",
+    "AEA",
+    "PAP"
+  ],
+  "key": {
+    "P": [
+      "minecraft:purpur_block",
+      "minecraft:end_stone"
+    ],
+    "A": [
+      "minecraft:purpur_block",
+      "minecraft:amethyst_shard"
+    ],
+    "E": "minecraft:ender_eye"
+  },
+  "result": {
+    "id": "cartobag:end_patch"
+  }
+}

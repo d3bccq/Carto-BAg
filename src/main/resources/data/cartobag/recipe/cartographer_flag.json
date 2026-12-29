@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "SWW",
+    "SDT"
+  ],
+  "key": {
+    "S": "minecraft:stick",
+    "W": "#minecraft:wool",
+    "D": "minecraft:red_dye",
+    "T": "minecraft:string"
+  },
+  "result": {
+    "id": "cartobag:cartographer_flag"
+  }
+}

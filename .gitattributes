@@ -1,0 +1,6 @@
+*.java text eol=lf
+*.md text eol=lf
+*.ps1 text eol=crlf
+*.cjs text eol=lf
+src/main/resources/** -text
+*.png binary

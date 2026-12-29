@@ -1,0 +1,17 @@
+/build/
+/out/
+/run/
+/.gradle/
+/.idea/
+/.vscode/
+*.jar
+*.class
+*.log
+*.iml
+.env
+.env.*
+/graphify-out/
+/.codex/
+/.agents/
+.DS_Store
+Thumbs.db

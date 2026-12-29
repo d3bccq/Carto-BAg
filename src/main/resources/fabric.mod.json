@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "cartobag",
+  "version": "0.8.0",
+  "icon": "assets/cartobag/textures/item/cartographer_bag.png",
+  "custom": {
+    "modmenu": {
+      "summary": "В инвентаре нажмите Ctrl + ЛКМ по сумке, улучшению или бумаге. С предметом в руке нажмите ПКМ по воздуху. Карта открывается клавишей M."
+    }
+  },
+  "name": "Сумка картографера",
+  "description": "В инвентаре нажмите Ctrl + ЛКМ по сумке, улучшению или бумаге. С предметом в руке нажмите ПКМ по воздуху. Карта открывается клавишей M.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "dev.cartobag.CartographerBag"
+    ],
+    "client": [
+      "dev.cartobag.client.BagClient"
+    ]
+  },
+  "mixins": [
+    {
+      "config": "cartobag.client.mixins.json",
+      "environment": "client"
+    },
+    "cartobag.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "26.4.1",
+    "java": ">=25",
+    "fabric-api": ">=0.170.1"
+  }
+}

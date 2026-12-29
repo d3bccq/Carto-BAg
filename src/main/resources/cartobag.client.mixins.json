@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "dev.cartobag.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["MouseHandlerMixin","InventoryMixin","ReaderStateMixin","ReaderRendererMixin","ReaderModelMixin","MapHandsMixin","MapHudMixin","MapCameraMixin"],
+  "injectors": {"defaultRequire": 1}
+}

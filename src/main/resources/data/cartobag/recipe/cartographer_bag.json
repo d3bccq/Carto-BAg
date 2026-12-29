@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "LLL",
+    "CBI",
+    "LLL"
+  ],
+  "key": {
+    "L": "minecraft:leather",
+    "C": "minecraft:compass",
+    "B": "minecraft:book",
+    "I": "minecraft:glow_ink_sac"
+  },
+  "result": {
+    "id": "cartobag:cartographer_bag"
+  },
+  "category": "equipment"
+}

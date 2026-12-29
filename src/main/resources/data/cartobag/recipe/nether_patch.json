@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BMB",
+    "MFM",
+    "BMB"
+  ],
+  "key": {
+    "B": "minecraft:blackstone",
+    "M": "minecraft:magma_block",
+    "F": "minecraft:blaze_powder"
+  },
+  "result": {
+    "id": "cartobag:nether_patch"
+  }
+}
