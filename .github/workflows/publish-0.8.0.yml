@@ -1,0 +1,29 @@
+name: Publish CartoBag 0.8.0
+on:
+  push:
+    branches: [publish/cartobag-0.8.0]
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: d3bccq/Carto-BAg
+      JAR: cartobag-0.8.0-mc26.4.1.jar
+      SOURCE: 17e9d231082a311e7dc16c2a44a69b4a23f2bf2c
+    steps:
+      - name: Verify and publish the Minecraft 26.4.1 build
+        run: |
+          set -euo pipefail
+          gh api "repos/$GH_REPO/contents/$JAR?ref=$GITHUB_SHA" -H 'Accept: application/vnd.github.raw+json' > "$JAR"
+          echo "f6c7273291e56ce06cfe38847148cddd2c75792cae2e0fb2abb39f85aa4945c5  $JAR" | sha256sum --check
+          gh release create v0.8.0 "$JAR" --target "$SOURCE" --title "Cartographer's Bag 0.8.0 · Minecraft 26.4.1 (Fabric)" --notes "Equip a satchel in its own slot and press **M** to open your atlas. Sketch routes, place flags and print sections as vanilla maps. The Odometer tracks newly charted chunks, and the End has its own scroll frame.
+
+          **Installation** — Download the JAR below and place it in the mods folder on both the client and server. Requires Minecraft Java 26.4.1, Java 25, Fabric Loader 0.20.1+ and Fabric API 0.170.1+.
+
+          [Getting started](https://github.com/d3bccq/Carto-BAg/blob/v0.8.0/README.md) · [Руководство и рецепты](https://github.com/d3bccq/Carto-BAg/blob/v0.8.0/README.ru.md)"
+          gh release download v0.8.0 -p "$JAR" -D verify
+          cmp "$JAR" "verify/$JAR"
+          gh release view v0.8.0 --json isDraft --jq '.isDraft' | grep -qx false
